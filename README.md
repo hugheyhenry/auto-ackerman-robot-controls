@@ -26,3 +26,4 @@ The goal of this project is to practice developing and gain experience with a re
 - [X] Velocity and steering comands
 - [X] Proportional wall approach controller
 - [X] PD wall-following controller
+- [ ] Odometry position control
