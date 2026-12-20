@@ -21,8 +21,8 @@ The goal of this project is to practice developing and gain experience with a re
 # Project Roadmap
 
 ### Phase 1 - Feedback Control and Getting Used to Robot
--[X] ROS 2 hardware communication
--[X] LiDAR and IMU data aquisition
--[X] Velocity and steering comands
--[X] Proportional wall approach controller
--[X] PD wall-following controller
+- [X] ROS 2 hardware communication
+- [X] LiDAR and IMU data aquisition
+- [X] Velocity and steering comands
+- [X] Proportional wall approach controller
+- [X] PD wall-following controller
