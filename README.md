@@ -1,6 +1,6 @@
 # auto-ackerman-robot-controls
 This contains all code for my ROSMASTER A1 project, including navigation, feedback control, state estimation, and path planning. Includes ROS2, Python, C++.
-The goal of this project is to practice developing and gain experience with a real time robotic system outside of the classroom / research. 
+The goal of this project is to practice developing and gain experience with a real time robotic system outside of the classroom / research. GIFS of implemented robot controllers are in /media.
 
 <img width="767" height="757" alt="image" src="https://github.com/user-attachments/assets/665a1a8d-940b-4b79-8835-5de10e0eeb08" />
 
