@@ -29,22 +29,22 @@ The goal of this project is to practice developing and gain experience with a re
 - [X] Odometry position control
 
 ### Phase 2 - Modeling and Simulation
-- [] Kinematic model
-- [] Controller Simulation
-- [] Model Validation
-- [] System Identification
+- [ ] Kinematic model
+- [ ] Controller Simulation
+- [ ] Model Validation
+- [ ] System Identification
 
 ### Phase 3 - Advanced Control Methods
-- [] Pure Pursuit path tracking 
-- [] Linear Quadratic Regulator (LQR) Control
-- [] Model Predictive Control (MPC)
-- [] Controller Analysis and Comparison 
+- [ ] Pure Pursuit path tracking 
+- [ ] Linear Quadratic Regulator (LQR) Control
+- [ ] Model Predictive Control (MPC)
+- [ ] Controller Analysis and Comparison 
 
 ### Phase 4 - State Estimation
-- [] Odometry
-- [] IMU Integration
-- [] Kalman Filter
-- [] Sensor Fusion
+- [ ] Odometry
+- [ ] IMU Integration
+- [ ] Kalman Filter
+- [ ] Sensor Fusion
 
 ## Control Architecture
 ROS 2 topics stream sensor measurements that are acted upon by the robot. Velocity commands are given to the robot based on the desired system state. These include LaserScan LiDAR measurements, Odometry position and velocity feedback, and Twist linear and angular velocity commands.
