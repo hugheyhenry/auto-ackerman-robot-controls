@@ -1,8 +1,7 @@
 # auto-ackerman-robot-controls
 This contains all code for my ROSMASTER A1 project, including navigation, feedback control, state estimation, and path planning. Includes ROS2, Python, C++.
-<img width="3024" height="4032" alt="image" src="https://github.com/user-attachments/assets/1d309208-7428-476a-86bd-f9a56c714f96" />
 The goal of this project is to practice developing and gain experience with a real time robotic system outside of the classroom / research. 
-
+<img width="3024" height="2000" alt="image" src="https://github.com/user-attachments/assets/1d309208-7428-476a-86bd-f9a56c714f96" />
 # Hardware 
 - ROSMASTER A1 Mobile Robot
 - Ackermann steering 
