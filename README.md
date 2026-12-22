@@ -59,6 +59,6 @@ The controllers will be evaluated through simulation and physical experimentatio
 
 ## Author
 
-Henry Hughey
-Georgia Institute of Technology
+Henry Hughey, 
+Georgia Institute of Technology, 
 B.S. Mechanical Engineering - Automation and Robotic Systems
